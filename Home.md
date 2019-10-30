@@ -1,0 +1,18 @@
+This application is a web application that allows the access and discovery of devices registered to AIoTES, and specifically into the SIL. It is a portal that was created using [Liferay 6.1.1-ce-ga2](https://www.liferay.com/), Java 7 and Tomcat 7. The back-end of the application is implemented in Java. For the user interface the application uses [JSF](https://en.wikipedia.org/wiki/JavaServer_Faces) + [Primefaces](https://www.primefaces.org/) + JavaScript.
+
+The application communicates through HTTP calls with the SIL. That means that before deploying this application you have to ensure that the SIL is up and running.
+
+
+**How to deploy it**
+* Use an operating system with Java 7
+* Download and install the following Liferay Portal version: liferay-portal-tomcat-6.1
+* Download Liferay SDK and the provided source code. Import the project and create the corresponding WAR file
+* Copy the created WAR file in the deploy folder of Liferay Portal and initialise the Tomcat
+
+**Docker image use**
+
+You can use this application by running the corresponding docker image available on the [Activage Docker Registry](https://docker-registry-activage.satrd.es/). You can run it using the following instructions: https://git.activageproject.eu/Deployment/DT-AIOTES_docker/src/master/Semantic_auto_discovery%20platform 
+
+**How to use it**
+
+For instructions of how to use it, please check the Poliformat platform and the corresponding course
